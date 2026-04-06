@@ -24,7 +24,7 @@ The architecture follows real-world cloud best practices, including:
 
 ## Architecture
 
-![Architecture Diagram](./aws_terraform_architecture.png)
+![Architecture Diagram](./TF-Phase-1.png)
 
 ### High-Level Design
 
@@ -48,7 +48,7 @@ The architecture follows real-world cloud best practices, including:
 
 ## Project Structure
 
-![Structure](./aws_terraform_architecture.png)
+![Structure](./Flow-Phase-1.png)
 
 ---
 
